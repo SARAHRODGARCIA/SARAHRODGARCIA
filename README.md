@@ -5,14 +5,22 @@
 
 ## 🚀 Top Projects
 
+## 🚀 Top Projects
+
+- [⚡ THUNDER](https://github.com/SARAHRODGARCIA/THUNDER)  
+  *Pipeline de Machine Learning para detecção de fraudes raras em dados transacionais.  
+  Inclui oversampling com SMOTENC, otimização de thresholds e suporte a multi-label fraud detection.*  
+
+- [🏥 MedTrustAI](https://github.com/SARAHRODGARCIA/MedTrustAI)  
+  *Modelo preditivo para detecção de fraudes em saúde corporativa.  
+  Gera base sintética de 10.000 atendimentos com fraudes (Phantom Billing, Upcoding e Duplicidade)  
+  e aplica técnicas de ML com interpretabilidade via SHAP e dashboards interativos.*  
+
 - [🔍 Heart Disease Prediction](https://github.com/SARAHRODGARCIA/heart_prediction)  
-  *Modelo de Machine Learning para prever doenças cardiovasculares.*
+  *Modelo de Machine Learning para prever doenças cardiovasculares.*  
 
 - [💳 Credit Score Analysis](https://github.com/SARAHRODGARCIA/credit_score_analysis)  
-  *Classificação de score bancário usando Decision Tree & Naive Bayes.*
-
-- [🎮 Games Dashboard](https://github.com/SARAHRODGARCIA/games_dashboard)  
-  *Dashboard interativo em Power BI para análise de vendas globais de jogos.*
+  *Classificação de score bancário usando Decision Tree & Naive Bayes.*  
 
 ---
 
