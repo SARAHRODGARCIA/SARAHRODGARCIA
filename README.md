@@ -1,8 +1,8 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=300&color=gradient&text=Welcome!&textBg=false&fontSize=25"/>
 
 👩🏼‍💻 Hi, I'm Sarah!  
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Afacad+Flux&size=22&pause=1000&color=000000&width=500&lines=Hello+World!;My+Name+is+Sarah;Data+Science+Student;Welcome+to+my+GitHub!)](https://git.io/typing-svg)
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Afacad+Flux&size=22&pause=1000&color=F7F7F7&width=500&lines=Hello+World!;My+Name+is+Sarah;Data+Science+Student;Welcome+to+my+GitHub!)](https://git.io/typing-svg)
 
 ---
 
