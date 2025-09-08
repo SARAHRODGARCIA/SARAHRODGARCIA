@@ -5,8 +5,6 @@
 
 ## 🚀 Top Projects
 
-## 🚀 Top Projects
-
 - [⚡ THUNDER](https://github.com/SARAHRODGARCIA/THUNDER)  
   *Pipeline de Machine Learning para detecção de fraudes raras em dados transacionais.  
   Inclui oversampling com SMOTENC, otimização de thresholds e suporte a multi-label fraud detection.*  
