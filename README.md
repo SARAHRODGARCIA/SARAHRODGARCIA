@@ -3,6 +3,16 @@
 👩🏼‍💻 Hi, I'm Sarah!  
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Afacad+Flux&size=22&pause=1000&color=000000&width=500&lines=Hello+World!;My+Name+is+Sarah;Data+Science+Student;Welcome+to+my+GitHub!)](https://git.io/typing-svg)
 
+## 🚀 Top Projects
+
+- [🔍 Heart Disease Prediction](https://github.com/SARAHRODGARCIA/heart_prediction)  
+  *Modelo de Machine Learning para prever doenças cardiovasculares.*
+
+- [💳 Credit Score Analysis](https://github.com/SARAHRODGARCIA/credit_score_analysis)  
+  *Classificação de score bancário usando Decision Tree & Naive Bayes.*
+
+- [🎮 Games Dashboard](https://github.com/SARAHRODGARCIA/games_dashboard)  
+  *Dashboard interativo em Power BI para análise de vendas globais de jogos.*
 
 ---
 
