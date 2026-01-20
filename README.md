@@ -5,6 +5,11 @@
 
 ## 🚀 Top Projects
 
+- [🏠 Já Morei](https://github.com/SARAHRODGARCIA/ja-morei)  
+  *Produto digital orientado a dados para análise de histórico residencial e apoio à tomada de decisão imobiliária.  
+  Inclui definição de MVP, arquitetura backend (Node.js/Firebase), lógica de matching, tratamento de dados sensíveis  
+  e foco em escalabilidade, UX e privacidade.*
+
 - [⚡ THUNDER](https://github.com/SARAHRODGARCIA/THUNDER)  
   *Pipeline de Machine Learning para detecção de fraudes raras em dados transacionais.  
   Inclui oversampling com SMOTENC, otimização de thresholds e suporte a multi-label fraud detection.*  
@@ -18,16 +23,19 @@
   *Modelo de Machine Learning para prever doenças cardiovasculares.*  
 
 - [💳 Credit Score Analysis](https://github.com/SARAHRODGARCIA/credit_score_analysis)  
-  *Classificação de score bancário usando Decision Tree & Naive Bayes.*  
+  *Classificação de score bancário usando Decision Tree e Naive Bayes.*  
+  
 
 ---
 
 ### 🔹 Main Skills
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
 
 ---
 
