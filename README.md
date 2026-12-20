@@ -22,15 +22,9 @@ Civil Engineer turned **Data Product Analyst/Scientist** based in Brazil, curren
 
 I focus on bridging **Data Analytics, Intelligent Automation, and Cybersecurity** to solve real-world problems—turning raw data into impact, saving hours of manual work, and building hands-on AI and security projects.
 
-- ⚡ **Real-world impact:** Automated a Supplier Recovery email standardization pipeline saving **~12 hours/month**.
-- 📊 **Analytics & Cloud BI:** Led global dashboard migrations from **Qlik to Power BI** and integrated recurrence dashboards with **Google Cloud Platform (BigQuery)**.
-- 🤖 **AI Agents & Training:** Built an AI chargeback evaluation agent and delivered internal **OpenCode & AI automation trainings** for Quality and IT teams.
-- 🛡️ **Cybersecurity:** Earned the **Cisco Introduction to Cybersecurity** badge and actively building interactive Red Team vs. Blue Team labs.
-- 🌍 **Open to:** 100% remote opportunities in **Data Analytics, Data Science, AI Automation, or Cybersecurity**.
-
 ---
 
-### 🚀 Featured Projects
+### Featured Projects:
 
 #### 🛡️ Cybersecurity & AI Simulation
 - **[♟️ The Cyber Purple Chess (CPC)](https://github.com/SARAHRODGARCIA)** *(In Progress)*
