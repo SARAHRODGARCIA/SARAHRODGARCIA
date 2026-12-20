@@ -1,9 +1,7 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=280&color=gradient&text=Welcome+to+my+GitHub!&textBg=false&fontSize=30&animation=fadeIn"/>
+
+<img width="100%" src="./binary-rain.svg" alt="Iridescent Binary Rain Banner"/>
 
 <div align="center">
-
-# Hi, I'm Sarah Garcia 👋🏼
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Afacad+Flux&size=22&pause=1000&color=6E40C9&center=true&vCenter=true&width=600&lines=Data+%26+Product+Analyst+%40+Ford+(via+Zeentech);Building+AI+Agents+%26+Smart+Automations;Exploring+Cybersecurity+%26+Ethical+Hacking;Open+to+100%25+Remote+Opportunities)](https://git.io/typing-svg)
 
 <p>
   <a href="https://www.linkedin.com/in/sarah-rodrigues-ggarcia" target="_blank">
@@ -18,13 +16,13 @@
 
 ---
 
-### 💡 About Me
+### About Me:
 
-Civil Engineer turned **Data & Junior Product Analyst** based in Brazil, currently working on Warranty Spend, Quality Analytics, and Process Automation at **Ford Motor Company (via Zeentech)**.
+Civil Engineer turned **Data Product Analyst/Scientist** based in Brazil, currently working on Warranty Spend, Quality Analytics, and Process Automation at **Ford Motor Company**.
 
 I focus on bridging **Data Analytics, Intelligent Automation, and Cybersecurity** to solve real-world problems—turning raw data into impact, saving hours of manual work, and building hands-on AI and security projects.
 
-- ⚡ **Real-world impact:** Automated a Supplier Recovery email standardization pipeline saving **~42–60 hours/month**.
+- ⚡ **Real-world impact:** Automated a Supplier Recovery email standardization pipeline saving **~12 hours/month**.
 - 📊 **Analytics & Cloud BI:** Led global dashboard migrations from **Qlik to Power BI** and integrated recurrence dashboards with **Google Cloud Platform (BigQuery)**.
 - 🤖 **AI Agents & Training:** Built an AI chargeback evaluation agent and delivered internal **OpenCode & AI automation trainings** for Quality and IT teams.
 - 🛡️ **Cybersecurity:** Earned the **Cisco Introduction to Cybersecurity** badge and actively building interactive Red Team vs. Blue Team labs.
