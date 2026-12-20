@@ -1,0 +1,79 @@
+<svg width="100%" height="260" viewBox="0 0 1200 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8f7ff" />
+      <stop offset="50%" stop-color="#eef2f7" />
+      <stop offset="100%" stop-color="#ecfdf5" />
+    </linearGradient>
+
+    
+    <linearGradient id="iridescent-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7" />
+      <stop offset="32%" stop-color="#f472b6" />
+      <stop offset="62%" stop-color="#10b981" />
+      <stop offset="88%" stop-color="#64748b" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+
+    <style>
+      .bin {
+        font-family: "Courier New", monospace;
+        font-size: 16px;
+        font-weight: 700;
+        fill: url(#iridescent-light);
+      }
+      .fall-1 { animation: fall 7s linear infinite; }
+      .fall-2 { animation: fall 9s linear infinite; animation-delay: -2s; }
+      .fall-3 { animation: fall 6s linear infinite; animation-delay: -4s; }
+      .fall-4 { animation: fall 10s linear infinite; animation-delay: -1s; }
+      .fall-5 { animation: fall 8s linear infinite; animation-delay: -5s; }
+      @keyframes fall {
+        0% { transform: translateY(-240px); opacity: 0; }
+        15% { opacity: 0.72; }
+        85% { opacity: 0.72; }
+        100% { transform: translateY(300px); opacity: 0; }
+      }
+      .title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 36px;
+        font-weight: 700;
+        fill: #1e1b4b;
+        letter-spacing: 1.5px;
+      }
+      .subtitle {
+        font-family: "Courier New", monospace;
+        font-size: 14px;
+        font-weight: 700;
+        fill: #6d28d9;
+        letter-spacing: 2.5px;
+      }
+    </style>
+  </defs>
+
+  
+  <rect width="1200" height="260" rx="14" fill="url(#bg-light)" stroke="#cbd5e1" stroke-width="1" />
+
+  
+  <g class="bin" opacity="0.55">
+    <text x="40" y="0" class="fall-1">1<tspan x="40" dy="22">0</tspan><tspan x="40" dy="22">1</tspan><tspan x="40" dy="22">1</tspan><tspan x="40" dy="22">0</tspan><tspan x="40" dy="22">0</tspan><tspan x="40" dy="22">1</tspan></text>
+    <text x="110" y="0" class="fall-3">0<tspan x="110" dy="22">1</tspan><tspan x="110" dy="22">0</tspan><tspan x="110" dy="22">1</tspan><tspan x="110" dy="22">1</tspan><tspan x="110" dy="22">0</tspan></text>
+    <text x="190" y="0" class="fall-2">1<tspan x="190" dy="22">1</tspan><tspan x="190" dy="22">0</tspan><tspan x="190" dy="22">0</tspan><tspan x="190" dy="22">1</tspan><tspan x="190" dy="22">0</tspan><tspan x="190" dy="22">1</tspan></text>
+    <text x="280" y="0" class="fall-4">0<tspan x="280" dy="22">0</tspan><tspan x="280" dy="22">1</tspan><tspan x="280" dy="22">0</tspan><tspan x="280" dy="22">1</tspan><tspan x="280" dy="22">1</tspan></text>
+    <text x="370" y="0" class="fall-5">1<tspan x="370" dy="22">0</tspan><tspan x="370" dy="22">0</tspan><tspan x="370" dy="22">1</tspan><tspan x="370" dy="22">0</tspan><tspan x="370" dy="22">1</tspan><tspan x="370" dy="22">0</tspan></text>
+    <text x="460" y="0" class="fall-1">0<tspan x="460" dy="22">1</tspan><tspan x="460" dy="22">1</tspan><tspan x="460" dy="22">0</tspan><tspan x="460" dy="22">1</tspan><tspan x="460" dy="22">0</tspan></text>
+    <text x="550" y="0" class="fall-3">1<tspan x="550" dy="22">0</tspan><tspan x="550" dy="22">1</tspan><tspan x="550" dy="22">0</tspan><tspan x="550" dy="22">0</tspan><tspan x="550" dy="22">1</tspan><tspan x="550" dy="22">1</tspan></text>
+    <text x="640" y="0" class="fall-4">0<tspan x="640" dy="22">1</tspan><tspan x="640" dy="22">0</tspan><tspan x="640" dy="22">1</tspan><tspan x="640" dy="22">1</tspan><tspan x="640" dy="22">0</tspan></text>
+    <text x="730" y="0" class="fall-2">1<tspan x="730" dy="22">1</tspan><tspan x="730" dy="22">0</tspan><tspan x="730" dy="22">1</tspan><tspan x="730" dy="22">0</tspan><tspan x="730" dy="22">0</tspan><tspan x="730" dy="22">1</tspan></text>
+    <text x="820" y="0" class="fall-5">0<tspan x="820" dy="22">0</tspan><tspan x="820" dy="22">1</tspan><tspan x="820" dy="22">1</tspan><tspan x="820" dy="22">0</tspan><tspan x="820" dy="22">1</tspan></text>
+    <text x="910" y="0" class="fall-1">1<tspan x="910" dy="22">0</tspan><tspan x="910" dy="22">1</tspan><tspan x="910" dy="22">0</tspan><tspan x="910" dy="22">1</tspan><tspan x="910" dy="22">1</tspan><tspan x="910" dy="22">0</tspan></text>
+    <text x="1000" y="0" class="fall-3">0<tspan x="1000" dy="22">1</tspan><tspan x="1000" dy="22">0</tspan><tspan x="1000" dy="22">0</tspan><tspan x="1000" dy="22">1</tspan><tspan x="1000" dy="22">0</tspan></text>
+    <text x="1090" y="0" class="fall-2">1<tspan x="1090" dy="22">0</tspan><tspan x="1090" dy="22">1</tspan><tspan x="1090" dy="22">1</tspan><tspan x="1090" dy="22">0</tspan><tspan x="1090" dy="22">1</tspan></text>
+    <text x="1155" y="0" class="fall-4">0<tspan x="1155" dy="22">1</tspan><tspan x="1155" dy="22">1</tspan><tspan x="1155" dy="22">0</tspan><tspan x="1155" dy="22">0</tspan><tspan x="1155" dy="22">1</tspan></text>
+  </g>
+
+  
+  <rect x="315" y="75" width="570" height="110" rx="16" fill="#ffffff" fill-opacity="0.78" stroke="#c4b5fd" stroke-width="1.5" />
+  <text x="600" y="128" text-anchor="middle" class="title">WELCOME TO MY GITHUB</text>
+  <text x="600" y="158" text-anchor="middle" class="subtitle">DATA • AI AGENTS • CYBERSECURITY</text>
+</svg>
